@@ -1,0 +1,58 @@
+nav{
+    padding: 10px 2%;
+    justify-content: space-between;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0,2);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.nav-left .menu-icon{
+    width: 22px;
+    margin-right: 25px;
+}
+.nav-left .logo{
+    width: 130px;
+}
+.nav-middle .search-box{
+    border: 1px solid #ccc;
+    margin-right: 15px;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+.nav-middle .search-box input{
+    border: 0;
+    outline: 0;
+    width: 400px;
+    background: transparent;
+}
+.nav-middle .search-box img{
+    width: 15px;
+    margin-left: -30px;
+}
+.nav-right img{
+    width: 25px;
+    margin-right: 25px;
+    cursor: pointer;
+}
+.nav-right .profile-icon{
+    width: 30px;
+    border-radius: 50%;
+}
+@media (max-width: 990px) {
+    
+    .menu-icon{
+        display: none;
+    }
+    .nav-right img{
+        display: none;
+    }
+    .nav-right .profile-icon{
+        display: block;
+        width: 30px;
+    }
+    .nav-middle .search-box{
+        width: 100px;
+        
+    }
+}
